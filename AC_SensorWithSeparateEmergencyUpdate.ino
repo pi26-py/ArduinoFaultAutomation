@@ -7,12 +7,6 @@
 #include <time.h>
 #include <ArduinoJson.h>
 
-const char* ssid = "RDFFLFI GUEST";
-const char* password = "RDFguest";
-
-// const char* ssid = "HONOR X7c";
-// const char* password = "r2d21993";
-
 
 #define DEVICE_ID 110001
 #define SENSOR_PIN 34
