@@ -13,15 +13,6 @@ const char* password = "RDFguest";
 // const char* ssid = "HONOR X7c";
 // const char* password = "r2d21993";
 
-//Firebase
-const char* firebaseHost = "https://adunotest-e49e9-default-rtdb.asia-southeast1.firebasedatabase.app";
-const char* firebaseAuth = "AIzaSyDWzq1V-dVsMJSdAnMG0VtITDG8-SCVpZQ";
-
-
-
-//API 
-const char* apiUrl = "https://10.10.10.27:5001/api/EmergencyLogger"; // your API endpoint
-const char* apiKey = "1qijuWY85BL6rWFAH3b49qHqvMjfVohk";                  // your API key
 
 #define DEVICE_ID 110001
 #define SENSOR_PIN 34
